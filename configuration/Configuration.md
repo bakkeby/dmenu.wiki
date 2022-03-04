@@ -253,6 +253,8 @@ The `min_width` setting controls the default (minimum) width of dmenu when cente
 this controls the size of dmenu when centered. It is possible to override this size by using the
 `-w` command line option to set the width of dmenu.
 
+Also refer to the [Centered](Centered) functionality.
+
 ### history
 
 ```c

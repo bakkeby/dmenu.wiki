@@ -31,4 +31,7 @@ Also note that the size of the emojis depends on the font size, so you may need 
 font size for the emoji font compared to what you use for other fonts in order for emojis to look
 about the same size as the rest of the text.
 
+Also refer to the [allow-color-font](https://tools.suckless.org/dmenu/patches/allow-color-font/)
+patch for dmenu.
+
 Back to [Functionality](Functionality).
