@@ -25,7 +25,6 @@ static unsigned long functionality = 0
 //	|PromptIndent // makes dmenu indent items at the same level as the prompt on multi-line views
 //	|RejectNoMatch // makes dmenu reject input if it would result in no matching item
 //	|RestrictReturn // disables Shift-Return and Ctrl-Return to restrict dmenu to only output one item
-//	|ShellEscape // escapes user input before returning to the shell (e.g. URLs)
 //	|ShowNumbers // makes dmenu display the number of matched and total items in the top right corner
 	|Sort // allow dmenu to sort menu items after matching
 	|TabSeparatedValues // makes dmenu hide values following a tab character
@@ -57,7 +56,6 @@ Here is the list of options:
 | [PromptIndent](PromptIndent) | Makes dmenu indent items at the same level as the prompt on multi-line views |
 | [RejectNoMatch](RejectNoMatch) | Makes dmenu reject input if it would result in no matching item |
 | [RestrictReturn](RestrictReturn) | Disables Shift-Return and Ctrl-Return to restrict dmenu to only output one item |
-| [ShellEscape](ShellEscape) | Escapes user input before returning to the shell (e.g. URLs) |
 | [ShowNumbers](ShowNumbers) | Makes dmenu display the number of matched and total items in the top right corner |
 | [Sort](Sort) | Allow dmenu to sort menu items after matching |
 | [TabSeparatedValues](TabSeparatedValues) | Makes dmenu hide values following a tab character |
