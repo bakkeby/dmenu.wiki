@@ -18,3 +18,4 @@ Here is a list of additional features:
 | [Dynamic Options](Dynamic_Options) | Dynamically update dmenu options based on user input (`-dy` command line argument) |
 | [High Priority](High_Priority) | Prioritises some menu options over others in match results (`-hp` command line argument) |
 | [Initial Text](Initial_Text) | Start dmenu with some text already typed in (`-it` command line argument) |
+| [Preselect](Preselect) | Start dmenu with a specific item being pre-selected (`-ps` command line argument) |
