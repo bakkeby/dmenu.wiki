@@ -80,7 +80,7 @@ supports case insensitive matching.
 Configuration wise it _is_ possible to set dedicated dynamic script, but one should only ever want
 to do this if the dmenu binary is to be hardcoded to always run such a script.
 
-The functionality originates from the
+This feature originates from the
 [dynamicoptions](https://tools.suckless.org/dmenu/patches/dynamicoptions/) patch for dmenu.
 
-Back to [Functionality](Functionality).
+Back to [Features](Features).
