@@ -1,6 +1,9 @@
 This section outlines the various configuration options in `config.h`, what they do and what to
 refer to.
 
+The general principle here is that the configuration defines the default behaviour of dmenu while
+most features and functionality can be enabled (or disabled) using command line arguments.
+
 ### fonts
 
 ```c
