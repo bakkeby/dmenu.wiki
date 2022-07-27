@@ -22,56 +22,57 @@ static char *colors[SchemeLast][ColCount] = {
 };
 ```
 
-The Xresource name will be on the form of `dmenu.<resource prefix>(fg|bg)color`.
+The Xresource name will be on the form of `dmenu.<resource prefix>.(fg|bg).color`.
 
 Taking the "norm" prefix from the `SchemeNorm` scheme as an example, this will lead to
 the following resource strings for the foreground and background colours:
-   - dmenu.normfgcolor
-   - dmenu.normbgcolor
+   - dmenu.norm.fg.color
+   - dmenu.norm.bg.color
 
 Here is a list of the resources read, what colour scheme they belong to and whether they affect the
 foreground or background colours. The resources have a `dmenu.` prefix.
 
 | Colour Scheme                              | dmenu.\<foreground\>   | dmenu.\<background\>   |
 |--------------------------------------------|------------------------|------------------------|
-| [SchemeNorm](SchemeNorm)                   | normfgcolor            | normbgcolor            |
-| [SchemeSel](SchemeSel)                     | selfgcolor             | selbgcolor             |
-| [SchemeOut](SchemeOut)                     | outfgcolor             | outbgcolor             |
-| [SchemeBorder](SchemeBorder)               | borderfgcolor          | borderbgcolor          |
-| [SchemePrompt](SchemePrompt)               | promptfgcolor          | promptbgcolor          |
-| [SchemeAdjacent](SchemeAdjacent)           | adjacentfgcolor        | adjacentbgcolor        |
-| [SchemeSelHighlight](SchemeSelHighlight)   | selhlfgcolor           | selhlbgcolor           |
-| [SchemeNormHighlight](SchemeNormHighlight) | normhlfgcolor          | normhlbgcolor          |
-| [SchemeHp](SchemeHp)                       | hpfgcolor              | hpbgcolor              |
+| [SchemeNorm](SchemeNorm)                   | norm.fg.color            | norm.bg.color        |
+| [SchemeSel](SchemeSel)                     | sel.fg.color             | sel.bg.color         |
+| [SchemeOut](SchemeOut)                     | out.fg.color             | out.bg.color         |
+| [SchemeBorder](SchemeBorder)               | border.fg.color          | border.bg.color      |
+| [SchemePrompt](SchemePrompt)               | prompt.fg.color          | prompt.bg.color      |
+| [SchemeAdjacent](SchemeAdjacent)           | adjacent.fg.color        | adjacent.bg.color    |
+| [SchemeSelHighlight](SchemeSelHighlight)   | selhl.fg.color           | selhl.bg.color       |
+| [SchemeNormHighlight](SchemeNormHighlight) | normhl.fg.color          | normhl.bg.color      |
+| [SchemeHp](SchemeHp)                       | hp.fg.color              | hp.bg.color          |
 
 Additionally the font used by dmenu can be specified using the following resource string:
    - dmenu.font
+
 ---
 
 ### Example setup
 
 ```
 ! === dmenu foreground colors ===
-dmenu.normfgcolor: #bbbbbb
-dmenu.selfgcolor: #eeeeee
-dmenu.outfgcolor: #333333
-dmenu.borderfgcolor: #000000
-dmenu.promptfgcolor: #eeeeee
-dmenu.adjacentfgcolor: #eeeeee
-dmenu.selhlfgcolor: #333333
-dmenu.normhlfgcolor: #222222
-dmenu.hpfgcolor: #333333
+dmenu.norm.fg.color: #bbbbbb
+dmenu.sel.fg.color: #eeeeee
+dmenu.out.fg.color: #333333
+dmenu.border.fg.color: #000000
+dmenu.prompt.fg.color: #eeeeee
+dmenu.adjacent.fg.color: #eeeeee
+dmenu.selhl.fg.color: #333333
+dmenu.normhl.fg.color: #222222
+dmenu.hp.fg.color: #333333
 
 ! === dmenu background colors ===
-dmenu.normbgcolor: #533A51
-dmenu.selbgcolor: #AF515A
-dmenu.outbgcolor: #CBAB6B
-dmenu.borderbgcolor: #AF515A
-dmenu.promptbgcolor: #333333
-dmenu.adjacentbgcolor: #BF616A
-dmenu.selhlbgcolor: #EBCB8B
-dmenu.normhlbgcolor: #CBAB6B
-dmenu.hpbgcolor: #A3BE8C
+dmenu.norm.bg.color: #533A51
+dmenu.sel.bg.color: #AF515A
+dmenu.out.bg.color: #CBAB6B
+dmenu.border.bg.color: #AF515A
+dmenu.prompt.bg.color: #333333
+dmenu.adjacent.bg.color: #BF616A
+dmenu.selhl.bg.color: #EBCB8B
+dmenu.normhl.bg.color: #CBAB6B
+dmenu.hp.bg.color: #A3BE8C
 ```
 
 ![dmenu_example_xresources.jpg](features/functionality/Xresources/dmenu_example_xresources.jpg)
