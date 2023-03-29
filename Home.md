@@ -67,6 +67,8 @@ Appearance:
    -p <text>, -prompt <text>     defines the prompt to be displayed to the left of the input field
    -l <lines>                    specifies the number of lines for grid presentation
    -g <columns>                  specifies the number of columns for grid presentation
+   -pwrl <int>                   specifies the powerline separator to use (values 0 through 4)
+   -pwrl_reduction <pixels>      adjusts the angle and size of the powerline separator
 
 Colors:
    -fn <font>                    defines the font or font set used
@@ -92,8 +94,9 @@ Colors:
 For color settings #RGB, #RRGGBB, and X color names are supported.
 
 Functionality:
-   -d <delimiter>                separates the input in two halves; print first and return second
+   -d <delimiter>                separates the input in two halves; display first and return second
    -D <delimiter>                as -d but based on the last occurrence of the delimiter
+   -dp                           when using -d or -D, display first and return original line (double print)
    -dy <command>                 a command used to dynamically change the dmenu options
    -hp <items>                   comma separated list of high priority items
    -it <text>                    starts dmenu with initial text already typed in
