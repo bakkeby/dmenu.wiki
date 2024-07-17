@@ -44,8 +44,10 @@ foreground or background colours. The resources have a `dmenu.` prefix.
 | [SchemeNormHighlight](SchemeNormHighlight) | normhl.fg.color          | normhl.bg.color      |
 | [SchemeHp](SchemeHp)                       | hp.fg.color              | hp.bg.color          |
 
-Additionally the font used by dmenu can be specified using the following resource string:
+Optionally the fonts used by dmenu can be specified using the following resource strings:
    - dmenu.font
+   - dmenu.selfont
+   - dmenu.outfont
 
 ---
 

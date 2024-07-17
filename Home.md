@@ -72,6 +72,8 @@ Appearance:
 
 Colors:
    -fn <font>                    defines the font or font set used
+   -fns <font>                   defines the selected item font or font set used
+   -fno <font>                   defines the output item font or font set used
    -nb <color>                   defines the normal background color
    -nf <color>                   defines the normal foreground color
    -sb <color>                   defines the selected background color

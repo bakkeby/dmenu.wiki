@@ -32,6 +32,20 @@ Refer to the [ColorEmoji](ColorEmoji) functionality if you plan to enable colour
 Refer to the fontconfig page for details when it comes to system configuration:
 * https://freedesktop.org/software/fontconfig/fontconfig-user.html
 
+```c
+/* Optionally specify separate font sets for selected and output menu items */
+static char *selfonts[] = {0};
+static char *outfonts[] = {0};
+```
+
+Optionally separate fonts or font sets can be specified for selected items and output items. The
+latter will only be visible when using Ctrl+Enter to select more than one item.
+
+By default these arrays are set to 0 which means to not use separate fonts. The selected and output
+fonts can be specified in the configuration, via command line arguments or via [[Xresources]].
+
+This can be used to make the selected item bold for example.
+
 ### prompt
 
 ```c
@@ -60,7 +74,7 @@ static const char *dynamic = NULL; /* -dy option; dynamic command to run on inpu
 The `dynamic` setting controls the default command that is executed on every input change to update
 the current options. This is more commonly set via the `-dy` command line option.
 
-For more information refer to the [Dynamic Options](Dynamic_Options) page.
+For more information refer to the [[Dynamic_Options]] page.
 
 ### symbols
 
@@ -129,7 +143,7 @@ The `functionality` setting controls whether specific features are enabled or di
 The user can control which features are enabled by uncommenting or commenting out listed options
 in this list.
 
-Refer to the [Functionality](Functionality) page for more details.
+Refer to the [[Functionality]] page for more details.
 
 ### alpha
 
@@ -188,7 +202,7 @@ Each colour scheme consists of a foreground colour which is used for text and a 
 that is used for the background in the bar.
 
 The resource prefix is used in relation to loading / overwriting the colour schemes via Xresources.
-Refer to the [Xresources](Xresources) functionality for more information on that.
+Refer to the [[Xresources]] functionality for more information on that.
 
 Should you need to add your own custom colour schemes then you can do so by expanding on the
 corresponding enum in dmenu.c. Start by searching for "SchemeNorm".
@@ -275,7 +289,7 @@ The `min_width` setting controls the default (minimum) width of dmenu when cente
 this controls the size of dmenu when centered. It is possible to override this size by using the
 `-w` command line option to set the width of dmenu.
 
-Also refer to the [Centered](Centered) functionality.
+Also refer to the [[Centered]] functionality.
 
 ### history
 
