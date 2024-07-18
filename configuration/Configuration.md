@@ -124,6 +124,7 @@ static unsigned long functionality = 0
 //	|HighlightAdjacent // makes dmenu highlight items adjacent to the selected item
 //	|Incremental // makes dmenu print out the current text each time a key is pressed
 //	|InstantReturn // makes dmenu select an item immediately if there is only one matching option left
+//	|NoInput // disables the input field in dmenu, forcing the user to select options using mouse or keyboard
 //	|Managed // allow dmenu to be managed by window managers (disables override_redirect)
 //	|PasswordInput // indicates that the input is a password and should be masked
 //	|PrintIndex // makes dmenu print out the 0-based index instead of the matched text itself

@@ -40,8 +40,7 @@ Refer to https://tools.suckless.org/dmenu/scripts/ for example scripts that can 
 For command line arguments refer either to the dmenu man page or the dmenu `--help` output.
 
 ```html
-$ dmenu --help
-usage: dmenu [-bcfiIjJkKnNrRsStuUvxyz] [-bw width] [-g columns] [-l lines] [-p prompt]
+usage: dmenu [-bcfiIjJkKnNrRsStuUvxyz] [-bw width] [-g columns] [-gw width] [-l lines] [-p prompt]
              [-dy command] [-it text] [-hp items] [-H histfile] [-h height] [-ps index]
              [-x offset] [-y offset] [-z width] [-m monitor] [-w windowid]
              [-fn font] [-nb color] [-nf color] [-sb color] [-sf color] ...
@@ -67,6 +66,7 @@ Appearance:
    -p <text>, -prompt <text>     defines the prompt to be displayed to the left of the input field
    -l <lines>                    specifies the number of lines for grid presentation
    -g <columns>                  specifies the number of columns for grid presentation
+   -gw <width>                   specifies the minimum width of columns in a grid presentation
    -pwrl <int>                   specifies the powerline separator to use (values 0 through 4)
    -pwrl_reduction <pixels>      adjusts the angle and size of the powerline separator
 
@@ -134,6 +134,8 @@ Functionality:
        -NoHighlightAdjacent      only the selected item is highlighted (default)
        -Incremental              makes dmenu print out the current text each time a key is pressed
        -NoIncremental            dmenu will not print out the current text each time a key is pressed (default)
+       -Input                    enables input field allowing the user to search through the options (default)
+       -NoInput                  disables the input field, forcing the user to select options using mouse or keyboard
        -Managed                  allows dmenu to be managed by a window manager
        -NoManaged                dmenu manages itself, window manager not to interfere (default)
        -PrintInputText           makes dmenu print the input text instead of the selected item

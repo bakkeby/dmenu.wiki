@@ -39,25 +39,26 @@ Here is the list of options:
 
 | Functionality   | Description   |
 |-----------------|---------------|
-| [Alpha](Alpha) | Enables transparency |
-| [CaseSensitive](CaseSensitive) | Makes dmenu case sensitive by default |
-| [Centered](Centered) | Makes dmenu appear in the center of the screen |
-| [ColorEmoji](ColorEmoji) | Enables color emoji support (removes Xft workaround) |
-| [ContinuousOutput](ContinuousOutput) | Makes dmenu print out selected items immediately rather than at the end |
-| [FuzzyMatch](FuzzyMatch) | Allows fuzzy-matching of items in dmenu |
-| [HighlightAdjacent](HighlightAdjacent) | Makes dmenu highlight items adjacent to the selected item |
-| [Incremental](Incremental) | Makes dmenu print out the current text each time a key is pressed |
-| [InstantReturn](InstantReturn) | Makes dmenu select an item immediately if there is only one matching option left |
-| [Managed](Managed) | Allow dmenu to be managed by window managers (disables override_redirect) |
-| [PasswordInput](PasswordInput) | Indicates that the input is a password and should be masked |
-| [PrintIndex](PrintIndex) | Makes dmenu print out the 0-based index instead of the matched text itself |
-| [PrintInputText](PrintInputText) | Makes dmenu print the input text instead of the selected item |
-| [PromptIndent](PromptIndent) | Makes dmenu indent items at the same level as the prompt on multi-line views |
-| [RejectNoMatch](RejectNoMatch) | Makes dmenu reject input if it would result in no matching item |
-| [RestrictReturn](RestrictReturn) | Disables Shift-Return and Ctrl-Return to restrict dmenu to only output one item |
-| [ShowNumbers](ShowNumbers) | Makes dmenu display the number of matched and total items in the top right corner |
-| [Sort](Sort) | Allow dmenu to sort menu items after matching |
-| [TopBar](TopBar) | Makes dmenu appear at the top of the screen |
-| [Xresources](Xresources) | Makes dmenu read X resources at startup |
+| [[Alpha]] | Enables transparency |
+| [[CaseSensitive]] | Makes dmenu case sensitive by default |
+| [[Centered]] | Makes dmenu appear in the center of the screen |
+| [[ColorEmoji]] | Enables color emoji support (removes Xft workaround) |
+| [[ContinuousOutput]] | Makes dmenu print out selected items immediately rather than at the end |
+| [[FuzzyMatch]] | Allows fuzzy-matching of items in dmenu |
+| [[HighlightAdjacent]] | Makes dmenu highlight items adjacent to the selected item |
+| [[Incremental]] | Makes dmenu print out the current text each time a key is pressed |
+| [[InstantReturn]] | Makes dmenu select an item immediately if there is only one matching option left |
+| [[NoInput]] Disables the input field forcing the user to select options using mouse or keyboard |
+| [[Managed]] | Allow dmenu to be managed by window managers (disables override_redirect) |
+| [[PasswordInput]] | Indicates that the input is a password and should be masked |
+| [[PrintIndex]] | Makes dmenu print out the 0-based index instead of the matched text itself |
+| [[PrintInputText]] | Makes dmenu print the input text instead of the selected item |
+| [[PromptIndent]] | Makes dmenu indent items at the same level as the prompt on multi-line views |
+| [[RejectNoMatch]] | Makes dmenu reject input if it would result in no matching item |
+| [[RestrictReturn]] | Disables Shift-Return and Ctrl-Return to restrict dmenu to only output one item |
+| [[ShowNumbers]] | Makes dmenu display the number of matched and total items in the top right corner |
+| [[Sort]] | Allow dmenu to sort menu items after matching |
+| [[TopBar]] | Makes dmenu appear at the top of the screen |
+| [[Xresources]] | Makes dmenu read X resources at startup |
 
-Back to [Features](Features).
+Back to [[Features]].
