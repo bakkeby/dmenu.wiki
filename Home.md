@@ -55,6 +55,7 @@ Placement options:
    -b                            dmenu is shown at the bottom of the screen
    -c                            dmenu is shown in the center of the screen
    -e <windowid>                 embed into the given window ID
+   -ea                           embed into the currently focused (active) window
    -m <monitor>                  specifies the monitor index to place dmenu on (starts at 0)
    -x <offset>                   specifies the x position relative to monitor
    -y <offset>                   specifies the y position relative to monitor

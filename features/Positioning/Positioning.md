@@ -28,6 +28,7 @@ Placement options:
    -b                            dmenu is shown at the bottom of the screen
    -c                            dmenu is shown in the center of the screen
    -e <windowid>                 embed into the given window ID
+   -ea                           embed into the currently focused (active) window
    -m <monitor>                  specifies the monitor index to place dmenu on (starts at 0)
    -x <offset>                   specifies the x position relative to monitor
    -y <offset>                   specifies the y position relative to monitor
@@ -38,6 +39,10 @@ The `-t`, `-b` and `-c` options controls the primary placement options as alread
 
 The `-e` option allows for dmenu to be embedded into another window such as tabbed as an example.
 Note that this option differs from the upstream suckless dmenu which uses the `-w` flag for embed.
+
+The `-ea` option allows for dmenu to be embedded into the currently focused window without having
+to provide the window ID. The window to embed into is identified by the `_NET_ACTIVE_WINDOW`
+property of the root window.
 
 By default dmenu will spawn on the monitor that is active and the `-m` option allows for dmenu to be
 spawned on a specified monitor. This assumes that dmenu has been compiled with the Xinerama library.
