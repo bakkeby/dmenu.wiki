@@ -48,7 +48,7 @@ Here is the list of options:
 | [[HighlightAdjacent]] | Makes dmenu highlight items adjacent to the selected item |
 | [[Incremental]] | Makes dmenu print out the current text each time a key is pressed |
 | [[InstantReturn]] | Makes dmenu select an item immediately if there is only one matching option left |
-| [[NoInput]] Disables the input field forcing the user to select options using mouse or keyboard |
+| [[NoInput]] | Disables the input field forcing the user to select options using mouse or keyboard |
 | [[Managed]] | Allow dmenu to be managed by window managers (disables override_redirect) |
 | [[PasswordInput]] | Indicates that the input is a password and should be masked |
 | [[PrintIndex]] | Makes dmenu print out the 0-based index instead of the matched text itself |
@@ -59,6 +59,6 @@ Here is the list of options:
 | [[ShowNumbers]] | Makes dmenu display the number of matched and total items in the top right corner |
 | [[Sort]] | Allow dmenu to sort menu items after matching |
 | [[TopBar]] | Makes dmenu appear at the top of the screen |
-| [[Xresources]] | Makes dmenu read X resources at startup |
+| [Xresources](Xresources) | Makes dmenu read X resources at startup |
 
 Back to [[Features]].
