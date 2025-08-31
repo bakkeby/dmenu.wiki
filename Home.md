@@ -141,8 +141,6 @@ Functionality:
        -NoManaged                dmenu manages itself, window manager not to interfere (default)
        -PrintInputText           makes dmenu print the input text instead of the selected item
        -NoPrintInputText         dmenu to print the text of the selected item (default)
-       -PromptIndent             makes dmenu indent items at the same level as the prompt on multi-line views
-       -NoPromptIndent           items on multi-line views are not indented (default)
        -ShowNumbers              makes dmenu display the number of matched and total items in the top right corner
        -NoShowNumbers            dmenu will not show item count (default)
        -Xresources               makes dmenu read X resources at startup (default)
