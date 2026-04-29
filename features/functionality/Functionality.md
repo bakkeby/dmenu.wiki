@@ -15,6 +15,7 @@ static unsigned long functionality = 0
 //	|ColorEmoji // enables color emoji support (removes Xft workaround)
 //	|ContinuousOutput // makes dmenu print out selected items immediately rather than at the end
 	|FuzzyMatch // allows fuzzy-matching of items in dmenu
+//	|MatchOutputText // allows matching on output text when split using delimiter
 //	|HighlightAdjacent // makes dmenu highlight items adjacent to the selected item
 //	|Incremental // makes dmenu print out the current text each time a key is pressed
 //	|InstantReturn // makes dmenu select an item immediately if there is only one matching option left
@@ -49,6 +50,7 @@ Here is the list of options:
 | [[InstantReturn]] | Makes dmenu select an item immediately if there is only one matching option left |
 | [[NoInput]] | Disables the input field forcing the user to select options using mouse or keyboard |
 | [[Managed]] | Allow dmenu to be managed by window managers (disables override_redirect) |
+| [[MatchOutputText]] | Allow dmenu to match on output text when using separator delimiters |
 | [[PasswordInput]] | Indicates that the input is a password and should be masked |
 | [[PrintIndex]] | Makes dmenu print out the 0-based index instead of the matched text itself |
 | [[PrintInputText]] | Makes dmenu print the input text instead of the selected item |

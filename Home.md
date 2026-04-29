@@ -131,6 +131,8 @@ Functionality:
        -NoContinuousOutput       dmenu prints out the selected items when enter is pressed (default)
        -FuzzyMatch               allows fuzzy-matching of items in dmenu (default)
        -NoFuzzyMatch             enables exact matching of items in dmenu
+       -MatchOutputText          allows matching on output text when split using delimiter
+       -NoMatchOutputText        disables matching on output text when split using delimiter (default)
        -HighlightAdjacent        makes dmenu highlight items adjacent to the selected item
        -NoHighlightAdjacent      only the selected item is highlighted (default)
        -Incremental              makes dmenu print out the current text each time a key is pressed
